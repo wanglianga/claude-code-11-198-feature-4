@@ -1,5 +1,5 @@
 node_modules/
 dist/
 .git/
-docs/verification/screenshots/
+docs/verification/
 publication-report.json

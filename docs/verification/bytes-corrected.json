@@ -1,9 +1,15 @@
 {
-  "A-0.json": 5593,
+  "A-0-supplements.json": 91,
+  "A-0.json": 5510,
+  "A-1-supplements.json": 2,
   "A-1.json": 5796,
+  "A-2-supplements.json": 2,
   "A-2.json": 5867,
-  "B-0.json": 5593,
+  "B-0-supplements.json": 91,
+  "B-0.json": 5510,
+  "B-1-supplements.json": 2,
   "B-1.json": 5476,
+  "B-2-supplements.json": 2,
   "B-2.json": 5867,
   "layout.json": 30
 }

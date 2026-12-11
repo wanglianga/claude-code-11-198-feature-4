@@ -6,6 +6,15 @@ export interface CueSlot {
   text: string;
 }
 
+/** 获准的同刻补充说明：与原话槽位独立计时，允许与相邻原话时段重叠。 */
+export interface SupplementCue {
+  id: string;
+  parent: number;
+  start: number;
+  end: number;
+  text: string;
+}
+
 export interface CaptionLayout {
   split: boolean;
   zones: number[];

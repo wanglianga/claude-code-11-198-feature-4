@@ -1,0 +1,285 @@
+{
+  "policyPath": "materials/policy-next.json",
+  "viewport": {
+    "width": 820,
+    "height": 700
+  },
+  "generationWaits": [
+    {
+      "view": "A-0",
+      "waitMs": 1.1,
+      "meta": "A-0.vtt5271 字节生成等待 1.1 毫秒28 条 cue下载 A-0.vtt"
+    },
+    {
+      "view": "B-1",
+      "waitMs": 0.5,
+      "meta": "B-1.vtt5083 字节生成等待 0.5 毫秒26 条 cue下载 B-1.vtt"
+    }
+  ],
+  "downloads": [
+    {
+      "view": "A-0",
+      "fileName": "A-0.vtt",
+      "path": "docs/verification/player/downloads/A-0.vtt",
+      "bytes": 5271,
+      "nativeCueCount": 28
+    },
+    {
+      "view": "B-1",
+      "fileName": "B-1.vtt",
+      "path": "docs/verification/player/downloads/B-1.vtt",
+      "bytes": 5083,
+      "nativeCueCount": 26
+    }
+  ],
+  "fileAudits": [
+    {
+      "file": "A-0.vtt",
+      "bytes": 5271,
+      "checks": {
+        "startsWebVtt": true,
+        "noRawAngleInText": true,
+        "hasCue3": true,
+        "literalEscaped": true,
+        "hasSupplement": true,
+        "noUnapprovedSupplement": true
+      },
+      "leakMarkers": []
+    },
+    {
+      "file": "B-1.vtt",
+      "bytes": 5083,
+      "checks": {
+        "startsWebVtt": true,
+        "noRawAngleInText": true,
+        "noSupplement": true
+      },
+      "leakMarkers": []
+    }
+  ],
+  "checkpoints": [
+    {
+      "view": "A-0",
+      "time": 0.25,
+      "expectedCount": 1,
+      "observed": [
+        {
+          "id": "1",
+          "start": 0,
+          "end": 2,
+          "text": "夜间公交，公开第 1 条。居民建议在东桥候车区先试行一个月，理由是避免人流在路口聚集。请在实施前公布日期。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "1"
+      ]
+    },
+    {
+      "view": "A-0",
+      "time": 2.25,
+      "expectedCount": 0,
+      "observed": [],
+      "blank": true,
+      "nativeCueIds": []
+    },
+    {
+      "view": "A-0",
+      "time": 4.25,
+      "expectedCount": 1,
+      "observed": [
+        {
+          "id": "3",
+          "start": 4,
+          "end": 6,
+          "text": "公开说明：区域 <东厅>、标记 A & B 是原话的一部分。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "3"
+      ]
+    },
+    {
+      "view": "A-0",
+      "time": 4.75,
+      "expectedCount": 2,
+      "observed": [
+        {
+          "id": "3",
+          "start": 4,
+          "end": 6,
+          "text": "公开说明：区域 <东厅>、标记 A & B 是原话的一部分。"
+        },
+        {
+          "id": "3-s1",
+          "start": 4.5,
+          "end": 6.5,
+          "text": "补充：请保持入口畅通。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "3",
+        "3-s1"
+      ]
+    },
+    {
+      "view": "A-0",
+      "time": 6.25,
+      "expectedCount": 2,
+      "observed": [
+        {
+          "id": "3-s1",
+          "start": 4.5,
+          "end": 6.5,
+          "text": "补充：请保持入口畅通。"
+        },
+        {
+          "id": "4",
+          "start": 6,
+          "end": 8,
+          "text": "站点调整，公开第 4 条。居民建议在南广场出入口保留旧入口一周，理由是方便晚班乘客换车。下一轮听证可核对试行情况。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "3-s1",
+        "4"
+      ]
+    },
+    {
+      "view": "B-1",
+      "time": 64.25,
+      "expectedCount": 1,
+      "observed": [
+        {
+          "id": "33",
+          "start": 64,
+          "end": 66,
+          "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "33"
+      ]
+    },
+    {
+      "view": "B-1",
+      "time": 68.25,
+      "expectedCount": 0,
+      "observed": [],
+      "blank": true,
+      "nativeCueIds": []
+    },
+    {
+      "view": "B-1",
+      "time": 72.25,
+      "expectedCount": 0,
+      "observed": [],
+      "blank": true,
+      "nativeCueIds": []
+    },
+    {
+      "view": "B-1",
+      "time": 74.25,
+      "expectedCount": 1,
+      "observed": [
+        {
+          "id": "38",
+          "start": 74,
+          "end": 76,
+          "text": "站点调整，公开第 38 条。居民建议在东桥候车区补充夜间指引，理由是方便晚班乘客换车。建议同时说明原入口何时停用。"
+        }
+      ],
+      "blank": false,
+      "nativeCueIds": [
+        "38"
+      ]
+    }
+  ],
+  "budget": {
+    "limitBytes": 47104,
+    "jsonResponseBytes": 16770,
+    "vttBytes": 10354,
+    "combinedBytes": 27124,
+    "combinedKiB": 26.49,
+    "withinLimit": true,
+    "received": [
+      {
+        "path": "captions/layout.json",
+        "bytes": 30
+      },
+      {
+        "path": "captions/A-0.json",
+        "bytes": 5510
+      },
+      {
+        "path": "captions/A-0-supplements.json",
+        "bytes": 91
+      },
+      {
+        "path": "captions/layout.json",
+        "bytes": 30
+      },
+      {
+        "path": "captions/layout.json",
+        "bytes": 30
+      },
+      {
+        "path": "captions/B-0-supplements.json",
+        "bytes": 91
+      },
+      {
+        "path": "captions/B-0.json",
+        "bytes": 5510
+      },
+      {
+        "path": "captions/B-1-supplements.json",
+        "bytes": 2
+      },
+      {
+        "path": "captions/B-1.json",
+        "bytes": 5476
+      }
+    ]
+  },
+  "standalone": {
+    "probeA475": {
+      "cueCount": 28,
+      "active": [
+        {
+          "id": "3",
+          "start": 4,
+          "end": 6,
+          "text": "公开说明：区域 &lt;东厅&gt;、标记 A &amp; B 是原话的一部分。",
+          "rendered": "公开说明：区域 <东厅>、标记 A & B 是原话的一部分。"
+        },
+        {
+          "id": "3-s1",
+          "start": 4.5,
+          "end": 6.5,
+          "text": "补充：请保持入口畅通。",
+          "rendered": "补充：请保持入口畅通。"
+        }
+      ]
+    },
+    "probeB6425": {
+      "cueCount": 26,
+      "active": [
+        {
+          "id": "33",
+          "start": 64,
+          "end": 66,
+          "text": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。",
+          "rendered": "站台照明，B版正式更正。居民建议在北门过街点周末增开一处入口，理由是减少雨天绕行。反馈统一归入本次公开记录。"
+        }
+      ]
+    },
+    "failedRequests": [
+      "http://127.0.0.1:8903/replay.wav net::ERR_ABORTED"
+    ]
+  },
+  "failures": []
+}

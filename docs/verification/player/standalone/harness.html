@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>standalone-vtt-check</title>
+<style>
+  #overlay { margin-top: 12px; min-height: 64px; padding: 12px 16px; background: #1d2a2e; color: #f4f8f8;
+             font: 18px system-ui, sans-serif; border-radius: 6px; max-width: 720px; white-space: pre-line; }
+</style>
+<video id="v" controls preload="metadata" src="./replay.wav" style="width:720px">
+  <track id="t" kind="captions" src="./A-0.vtt" srcLang="zh" default>
+  <track id="t2" kind="captions" src="./B-1.vtt" srcLang="zh">
+</video>
+<div id="overlay">（等待定位）</div>
+<script>
+window.__probe = (trackId, time) => new Promise((resolve) => {
+  const video = document.getElementById('v');
+  const node = document.getElementById(trackId);
+  const track = node.track;
+  const overlay = document.getElementById('overlay');
+  const finish = (extra) => resolve(Object.assign({
+    readyState: track.readyState,
+    cueCount: track.cues ? track.cues.length : 0,
+    // text 为规范定义的原始 cue 文本（保留实体）；getCueAsHTML 才是浏览器实际渲染结果。
+    active: Array.from(track.activeCues || []).map((c) => ({
+      id: c.id,
+      start: c.startTime,
+      end: c.endTime,
+      text: c.text,
+      rendered: c.getCueAsHTML().textContent,
+    })),
+  }, extra || {}));
+  const timer = setTimeout(() => finish({ timedOut: true }), 8000);
+  node.addEventListener('error', () => { clearTimeout(timer); finish({ error: 'track-error' }); }, { once: true });
+  // 必须先切 showing，非 default 轨道才会发起加载。
+  track.mode = 'showing';
+  const start = () => {
+    video.currentTime = time;
+    setTimeout(() => {
+      // 可见层直接使用原生解析结果的渲染 DOM，与浏览器字幕渲染同源。
+      overlay.textContent = Array.from(track.activeCues || [])
+        .map((c) => c.getCueAsHTML().textContent).join('\n') || '本时段无公开字幕';
+      clearTimeout(timer);
+      finish();
+    }, 600);
+  };
+  // 无头环境 readyState/load 事件可能缺失，直接轮询 cues 是否已装载。
+  if (track.cues && track.cues.length > 0) start();
+  else {
+    const poll = setInterval(() => {
+      if (track.cues && track.cues.length > 0) { clearInterval(poll); start(); }
+    }, 50);
+  }
+});
+</script>

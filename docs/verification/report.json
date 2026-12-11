@@ -90,33 +90,45 @@
     "blank": 28
   },
   "captionBytesInitial": {
-    "A-0.json": 5747,
+    "A-0-supplements.json": 91,
+    "A-0.json": 5664,
+    "A-1-supplements.json": 2,
     "A-1.json": 5796,
+    "A-2-supplements.json": 2,
     "A-2.json": 5867,
-    "B-0.json": 5747,
+    "B-0-supplements.json": 91,
+    "B-0.json": 5664,
+    "B-1-supplements.json": 2,
     "B-1.json": 5639,
+    "B-2-supplements.json": 2,
     "B-2.json": 5867,
     "layout.json": 30
   },
   "captionBytesCorrected": {
-    "A-0.json": 5593,
+    "A-0-supplements.json": 91,
+    "A-0.json": 5510,
+    "A-1-supplements.json": 2,
     "A-1.json": 5796,
+    "A-2-supplements.json": 2,
     "A-2.json": 5867,
-    "B-0.json": 5593,
+    "B-0-supplements.json": 91,
+    "B-0.json": 5510,
+    "B-1-supplements.json": 2,
     "B-1.json": 5476,
+    "B-2-supplements.json": 2,
     "B-2.json": 5867,
     "layout.json": 30
   },
   "changedFiles": [
     {
       "name": "A-0.json",
-      "initialBytes": 5747,
-      "correctedBytes": 5593
+      "initialBytes": 5664,
+      "correctedBytes": 5510
     },
     {
       "name": "B-0.json",
-      "initialBytes": 5747,
-      "correctedBytes": 5593
+      "initialBytes": 5664,
+      "correctedBytes": 5510
     },
     {
       "name": "B-1.json",
@@ -124,7 +136,7 @@
       "correctedBytes": 5476
     }
   ],
-  "changedTotalBytes": 16662,
+  "changedTotalBytes": 16496,
   "changeLimitBytes": 30720,
   "withinLimit": true,
   "failures": []

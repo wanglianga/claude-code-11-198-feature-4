@@ -241,7 +241,11 @@ async function walkPhase(label, policy, browser) {
 }
 
 async function main() {
-  await rm(verifyDir, { recursive: true, force: true });
+  // 只清理本脚本自己的产物；播放器验收产物位于 player/ 子目录，须保留。
+  await rm(shotDir, { recursive: true, force: true });
+  for (const name of ['report.json', 'bytes-initial.json', 'bytes-corrected.json']) {
+    await rm(join(verifyDir, name), { force: true });
+  }
   await mkdir(shotDir, { recursive: true });
 
   // ---- 阶段 1：初版发布（空策略）----

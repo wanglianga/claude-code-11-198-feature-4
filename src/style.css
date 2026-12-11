@@ -118,3 +118,93 @@ audio {
   width: 100%;
   max-width: 480px;
 }
+
+.player {
+  margin-top: 28px;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid #d7e1e1;
+  border-radius: 8px;
+}
+
+.player h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.vtt-meta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 13px;
+  color: #41606a;
+  margin-bottom: 12px;
+}
+
+.vtt-meta a {
+  margin-left: auto;
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: #213337;
+  color: #fff;
+  text-decoration: none;
+}
+
+.seek-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.seek-bar input {
+  width: 110px;
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid #9bb0b3;
+  border-radius: 4px;
+}
+
+.seek-bar button {
+  font: inherit;
+  padding: 6px 14px;
+  border: 1px solid #213337;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+}
+
+#replay {
+  width: 100%;
+  max-width: 640px;
+}
+
+#active-captions {
+  margin-top: 12px;
+  min-height: 56px;
+  padding: 10px 14px;
+  background: #1d2a2e;
+  color: #f4f8f8;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+#active-captions ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.active-cue {
+  line-height: 1.5;
+}
+
+.caption-blank {
+  margin: 0;
+  color: #9bb4b9;
+  font-style: italic;
+}

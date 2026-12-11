@@ -91,3 +91,6 @@ temp/
 *recording*.webm
 *recording*.mp4
 *trace*.jsonl
+
+# 播放器核验：独立目录中的音轨副本可由 public/replay.wav 重新生成
+docs/verification/player/standalone/replay.wav
